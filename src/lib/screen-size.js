@@ -22,7 +22,9 @@ export const SCREEN_SIZE = [
   { name: 'iPhone 12 Pro', width: 390, height: 844 },
   { name: 'iPhone SE', width: 375, height: 667 },
   { name: 'iPhone X', width: 375, height: 812 },
-  { name: 'iPhone XR', width: 414, height: 896 }
+  { name: 'iPhone XR', width: 414, height: 896 },
+
+  { name: '1920 px tablet', width: 1920, height: 1080 } // ×
 ];
 
 export default SCREEN_SIZE;
