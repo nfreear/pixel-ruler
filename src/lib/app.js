@@ -15,8 +15,8 @@ import './PasteImageButtonElement.js';
 import './RulersGuides.V2.js';
 import './SettingsDialogButtonElement.js';
 import './UploadImageButtonElement.js';
-import '../../elements/src/components/MyLocalStorageElement.js';
-import '../../elements/src/components/MySiteCounterElement.js';
+// import 'ndf-elements/src/components/MyLocalStorageElement.js';
+// import 'ndf-elements/src/components/MySiteCounterElement.js';
 
 const ROOT = document.documentElement;
 

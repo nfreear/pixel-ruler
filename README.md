@@ -15,9 +15,7 @@ If you can’t see your device and screen dimensions in the selector, then [visi
 
 ## About
 
-This tool is being developed to test for the new [Success Criterion 2.5.8 Target Size (Minimum)][tsm] in the _DRAFT_ Web Content Accessibility Guidelines 2.2 standard.
-
-> WCAG 2.2 is scheduled to be completed and published in 2023 Q3 (July, August, September) ([WAI][q3]).
+This tool is being developed to test for the new [Success Criterion 2.5.8 Target Size (Minimum)][tsm] in the Web Content Accessibility Guidelines 2.2 standard.
 
 It is a work-in-progress! [Feedback welcome][issues]!
 
